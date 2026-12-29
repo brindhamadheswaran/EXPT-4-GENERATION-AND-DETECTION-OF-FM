@@ -50,9 +50,19 @@ analysis.
  If any Error, correct it in code and execute again 
 
 # TABULATION 
+<img width="4080" height="1880" alt="WhatsApp Image 2026-12-29 at 9 10 04 AM" src="https://github.com/user-attachments/assets/bbce4e85-b89a-4417-982a-626e187a7b4f" />
 
 # CALCULATION 
 
+<img width="2160" height="3840" alt="WhatsApp Image 2026-12-29 at 9 10 45 AM" src="https://github.com/user-attachments/assets/67dd5a4b-4e6b-4f44-970e-819a435e3216" />
+
+<img width="2160" height="3840" alt="WhatsApp Image 2026-12-29 at 9 10 56 AM" src="https://github.com/user-attachments/assets/be142d1f-42bd-4060-82a5-427c6aeca23b" />
+
+<img width="1600" height="734" alt="WhatsApp Image 2026-12-29 at 9 11 07 AM" src="https://github.com/user-attachments/assets/81994f6d-39a3-4727-9f53-89d17f7cfc54" />
 # MODEL GRAPH 
 
+<img width="1600" height="1129" alt="WhatsApp Image 2026-12-29 at 9 12 18 AM" src="https://github.com/user-attachments/assets/bfad816e-af13-4a95-ac94-64109fea8f00" />
+
 # RESULT
+
+<img width="1600" height="764" alt="WhatsApp Image 2026-12-29 at 9 12 32 AM" src="https://github.com/user-attachments/assets/3d626283-235e-43a7-b9c0-4b3afee61d29" />
