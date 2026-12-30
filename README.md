@@ -66,3 +66,5 @@ analysis.
 # RESULT
 
 <img width="1600" height="764" alt="WhatsApp Image 2026-12-29 at 9 12 32 AM" src="https://github.com/user-attachments/assets/3d626283-235e-43a7-b9c0-4b3afee61d29" />
+MARKS SPLITUP
+<img width="1600" height="617" alt="WhatsApp Image 2026-12-30 at 2 24 32 PM" src="https://github.com/user-attachments/assets/8fc5217c-a40e-49ab-9a95-3f5f81459424" />
